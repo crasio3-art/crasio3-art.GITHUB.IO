@@ -1,11 +1,3 @@
-[escuela_de_m_sica_y_arte_esparta_landing_page.html](https://github.com/user-attachments/files/36577932/escuela_de_m_sica_y_arte_esparta_landing_page.html)
-<!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Escuela de Música y Arte Esparta | Arequipa, Perú</title>
-
   <!-- =========================================================================
        GUÍA RÁPIDA DE EDICIÓN PERSONAL (ESCUELA DE MÚSICA Y ARTE ESPARTA)
        1. NÚMERO DE WHATSAPP: Busca "51957976765" al final de este archivo en la
