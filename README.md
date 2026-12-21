@@ -612,7 +612,7 @@
         <!-- Foto 5 -->
         <div
           onclick="openLightbox(this)"
-          data-title="Artes Plásticas"
+          data-title="Préstamo de Instrumentos y Artes Plásticas"
           data-desc="Contamos con instrumentos listos en estudio previa coordinación para que inicies tu formación sin barreras."
           class="group relative rounded-2xl overflow-hidden gold-border-subtle hover:gold-border-strong cursor-pointer bg-surface h-72 shadow-gold-card"
         >
@@ -629,7 +629,7 @@
           </div>
           <div class="absolute bottom-0 left-0 right-0 p-6">
             <span class="text-[11px] font-bold uppercase tracking-widest text-gold">Arte y Facilidades</span>
-            <h3 class="font-serif text-lg font-bold text-white mt-1">Artes Plásticas</h3>
+            <h3 class="font-serif text-lg font-bold text-white mt-1">Artes Plásticas & Préstamo</h3>
             <p class="text-stone-300 text-xs mt-1">Dibujo académico, pintura e instrumentos disponibles en aula.</p>
           </div>
         </div>
@@ -1388,6 +1388,10 @@
     });
 
     // Inicialización al cargar
+    window.addEventListener('DOMContentLoaded', syncPhoneDisplays);
+  </script>
+</body>
+</html>
     window.addEventListener('DOMContentLoaded', syncPhoneDisplays);
   </script>
 </body>
