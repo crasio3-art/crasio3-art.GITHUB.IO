@@ -629,7 +629,7 @@
           </div>
           <div class="absolute bottom-0 left-0 right-0 p-6">
             <span class="text-[11px] font-bold uppercase tracking-widest text-gold">Arte y Facilidades</span>
-            <h3 class="font-serif text-lg font-bold text-white mt-1">Artes Plásticas & Préstamo</h3>
+            <h3 class="font-serif text-lg font-bold text-white mt-1">Artes Plásticas</h3>
             <p class="text-stone-300 text-xs mt-1">Dibujo académico, pintura e instrumentos disponibles en aula.</p>
           </div>
         </div>
@@ -681,7 +681,7 @@
             </div>
             <div>
               <h3 class="font-serif text-sm font-bold text-white">Valeria Mendoza</h3>
-              <p class="text-xs text-gold-light">Mamá de alumno de Piano (8 años) • Arequipa</p>
+              <p class="text-xs text-gold-light">Mamá de estudiante de Piano (8 años) • Arequipa</p>
             </div>
           </div>
         </article>
@@ -711,7 +711,7 @@
             </div>
             <div>
               <h3 class="font-serif text-sm font-bold text-white">Carlos Huamán</h3>
-              <p class="text-xs text-gold-light">Alumno de Guitarra Clásica y Flamenca</p>
+              <p class="text-xs text-gold-light">Estudiante de Guitarra Clásica y Flamenca</p>
             </div>
           </div>
         </article>
