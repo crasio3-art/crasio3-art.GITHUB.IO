@@ -223,7 +223,6 @@
         <!-- Columna Emblema Central -->
         <div class="lg:col-span-5 flex justify-center">
           <div class="relative w-72 h-72 sm:w-96 sm:h-96 flex items-center justify-center">
-            <div class="absolute inset-0 rounded-full border border-dashed border-gold/30 ring-orbit"></div>
             <div class="absolute inset-4 rounded-full border border-gold/20"></div>
             <div class="absolute inset-8 rounded-full bg-gold/10 blur-2xl"></div>
 
